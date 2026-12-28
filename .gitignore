@@ -1,0 +1,22 @@
+# Flutter / Dart build output — never commit these
+.dart_tool/
+build/
+.packages
+.pub-cache/
+.pub/
+coverage/
+
+# Generated / local files
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit
+.env
+*.env
