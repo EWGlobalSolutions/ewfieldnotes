@@ -1,7 +1,7 @@
 # FieldNotes AI
 
 Offline-first AI field notes & estimate generator for tradespeople.
-Live at https://ew-fieldnotes.pages.dev (Flutter web on Cloudflare Pages).
+Live at https://ewfieldnotes.pages.dev (Flutter web on Cloudflare Pages).
 
 ## Features
 - Voice capture -> AI-parsed estimate line items (bring-your-own OpenAI key, local fallback)
